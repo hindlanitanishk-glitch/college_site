@@ -1,0 +1,98 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #f4f6f9;
+}
+
+header {
+  background: #1a3c6e;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+main {
+  max-width: 800px;
+  margin: 30px auto;
+  padding: 20px;
+  background: white;
+  border-radius: 8px;
+}
+
+a {
+  color: #1a3c6e;
+  font-weight: bold;
+}
+nav {
+  background: #0f2748;
+  padding: 12px;
+  text-align: center;
+}
+
+nav a {
+  color: white;
+  margin: 0 15px;
+  text-decoration: none;
+}
+form label {
+  display: block;
+  margin-top: 15px;
+  font-weight: bold;
+}
+
+form input, form textarea {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  box-sizing: border-box;
+}
+
+button {
+  margin-top: 20px;
+  padding: 10px 25px;
+  background: #1a3c6e;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.success {
+  color: green;
+  font-weight: bold;
+}
+.error {
+  color: red;
+  font-weight: bold;
+}
+
+.row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #ddd;
+  padding: 8px 0;
+}
+
+.row button {
+  margin-top: 0;
+}
+
+.danger {
+  background: #b32d2d;
+}
+.notice {
+  border-left: 4px solid #1a3c6e;
+  background: #f4f6f9;
+  padding: 5px 15px;
+  margin: 10px 0;
+}
+
+select {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+}
+.notice-text {
+    white-space: pre-line;
+}

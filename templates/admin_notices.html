@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+{% block title %}Manage Notices{% endblock %}
+{% block heading %}Manage Notices{% endblock %}
+{% block content %}
+  <p><a href="/admin">Back to Admin</a></p>
+
+  <h3>Add Notice</h3>
+  <form method="POST">
+    <label>Title</label>
+    <input type="text" name="title" required>
+
+    <label>Details</label>
+    <textarea name="details" rows="4" required></textarea>
+
+    <button type="submit">Add Notice</button>
+  </form>
+
+  <h3>All Notices</h3>
+  {% for n in notices %}
+    <form method="POST" action="/admin/notices/delete/{{ n.id }}" class="row">
+      <span>{{ n.title }} ({{ n.date }})</span>
+      <button type="submit" class="danger">Delete</button>
+    </form>
+  {% endfor %}
+{% endblock %}

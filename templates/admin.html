@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+{% block title %}Admin{% endblock %}
+{% block heading %}Admin Panel{% endblock %}
+{% block content %}
+  .<p><a href="/admin/notices">Notices</a> | <a href="/admin/students">Students</a> | <a href="/messages">Messages</a> | <a href="/logout">Logout</a></p>
+
+  <h3>Add Course</h3>
+  <form method="POST" action="/admin/add">
+    <label>Course Name</label>
+    <input type="text" name="name" required>
+
+    <label>Duration</label>
+    <input type="text" name="duration" placeholder="3 Years" required>
+
+    <button type="submit">Add</button>
+  </form>
+
+  <h3>All Courses</h3>
+  {% for c in courses %}
+    <form method="POST" action="/admin/delete/{{ c.id }}" class="row">
+      <span>{{ c.name }} - {{ c.duration }}</span>
+      <button type="submit" class="danger">Delete</button>
+    </form>
+  {% endfor %}
+{% endblock %}

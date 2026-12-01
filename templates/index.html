@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block title %}Home{% endblock %}
+{% block heading %}Welcome to My College{% endblock %}
+{% block content %}
+  <p>Admissions open for BCA, BBA and B.Com.</p>
+
+  <h3>Latest Notices</h3>
+  {% for n in notices %}
+    <div class="notice">
+      <b>{{ n.title }}</b> <small>({{ n.date }})</small>
+      <p class="notice-text">{{ n.details }}</p>
+    </div>
+  {% else %}
+    <p>No notices yet.</p>
+  {% endfor %}
+  <a href="/notices">See all notices</a>
+{% endblock %}

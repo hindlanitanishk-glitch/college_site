@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+{% block title %}Notices{% endblock %}
+{% block heading %}All Notices{% endblock %}
+{% block content %}
+  {% for n in notices %}
+    <div class="notice">
+      <b>{{ n.title }}</b> <small>({{ n.date }})</small>
+      <p>{{ n.details }}</p>
+    </div>
+  {% else %}
+    <p>No notices yet.</p>
+  {% endfor %}
+{% endblock %}

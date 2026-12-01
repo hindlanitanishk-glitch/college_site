@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% block title %}Courses{% endblock %}
+{% block heading %}Our Courses{% endblock %}
+{% block content %}
+  <ul>
+    {% for c in courses %}
+      <li>{{ c.name }} - {{ c.duration }}</li>
+    {% endfor %}
+  </ul>
+{% endblock %}

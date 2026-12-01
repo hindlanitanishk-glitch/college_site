@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+{% block title %}Student Search{% endblock %}
+{% block heading %}Student Search{% endblock %}
+{% block content %}
+  <form method="POST">
+    <label>Roll number ya naam</label>
+    <input type="text" name="query" value="{{ query }}" required>
+    <button type="submit">Search</button>
+  </form>
+
+  {% if results is not none %}
+    <h3>Results</h3>
+    {% for s in results %}
+      <div class="notice">
+        <b>{{ s.name }}</b><br>
+        Roll No: {{ s.roll_no }}<br>
+        Course: {{ s.course }}
+      </div>
+    {% else %}
+      <p>Koi student nahi mila.</p>
+    {% endfor %}
+  {% endif %}
+{% endblock %}
